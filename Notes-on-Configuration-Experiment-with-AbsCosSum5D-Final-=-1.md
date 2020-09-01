@@ -6,3 +6,7 @@ When configuring with the number of blocks as priority, launching with **53,532*
 
 When allowing double the depth in Phase II and launching with **31,738** blocks, the ratio at the time of termination was 1.5334, having generated **66,244,576** regions.
 
+
+
+
+
