@@ -11,6 +11,9 @@ On the power9 node, then source the setup script:
     source ~paterno/setup-power-environment.sh
 
 
-In $TOPDIR, make a `build` directory. In that directory, setup a build using `cmake`:
+Define `TOPDIR` to point to a directory in which you will clone `gpuintegration`.
+In $TOPDIR create the `externals/include` and `externals/lib` directory, for the CUBA header and library.
 
-    cmake -DCMAKE_MODULE_PATH="/data/${USER}/power/repos/gpuintegration/cubacpp/cmake/modules/" -DCUBA_DIR=$TOPDIR/cuba -DCMAKE_BUILD_TYPE=Release ../
+In `$TOPDIR/gpuintegration`, make a `build` directory. In that directory, setup a build using `cmake`:
+
+    cmake -DCMAKE_MODULE_PATH="${TOPDIR}/gpuintegration/cubacpp/cmake/modules/" -DCUBA_DIR=$TOPDIR/externals -DCMAKE_BUILD_TYPE=Release ../
