@@ -13,4 +13,4 @@ On the power9 node, then source the setup script:
 
 In $TOPDIR, make a `build` directory. In that directory, setup a build using `cmake`:
 
-    cmake -DCMAKE_MODULE_PATH="/data/paterno/power/repos/gpuintegration/cubacpp/cmake/modules/" -DCUBA_DIR=$TOPDIR/cuba -DCMAKE_BUILD_TYPE=Release ../
+    cmake -DCMAKE_MODULE_PATH="/data/$USER/power/repos/gpuintegration/cubacpp/cmake/modules/" -DCUBA_DIR=$TOPDIR/cuba -DCMAKE_BUILD_TYPE=Release ../
