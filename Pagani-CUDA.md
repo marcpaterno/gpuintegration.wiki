@@ -7,4 +7,4 @@ Set the environment variable PAGANI_DIR to the directory that contains the cudaP
 
 * "mkdir build"
 * cd build
-* cmake ../ -DPAGANI_DIR=${PAGANI_DIR}
+* cmake ../ -DPAGANI_DIR=${PAGANI_DIR} -DCMAKE_BUILD_TYPE="Release"
