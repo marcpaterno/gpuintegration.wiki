@@ -69,7 +69,7 @@ cmake ../ -DGPUINTEGRATION_BUILD_CUDA=TRUE -DGPUINTEGRATION_BUILD_KOKKOS=TRUE -D
 ```
 KokkosKernels_DIR: /home/isaki001/numint/kokkos-kernels/build/lib64/cmake/KokkosKernels
 DPCT_DIR: /home/isaki001/intel/oneapi/dpcpp-ct/latest/include
-
+export SYCL_DIR="/opt/intel/compiler/2022.0.2/linux/include/sycl"
 ```
 
 
